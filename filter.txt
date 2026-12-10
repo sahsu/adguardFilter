@@ -1213,3 +1213,9 @@ subhd.tv##body > .text-center
 ||litera-reader.com^
 ||counter.yadro.ru^
 z-lib.sk##.lr-ad
+
+! Dec 10, 2026 https://www.wnacg.com (頂部 dlh 橫幅＋偽裝成畫廊項目的 300x400 廣告圖，全在 t3/t4.qy0.ru)
+||t3.qy0.ru^
+||t4.qy0.ru^
+wnacg.com##div.dlh
+wnacg.com##li.li.gallary_item:has(div.pic_box.cate-10)
