@@ -1209,3 +1209,7 @@ subhd.tv##body > .text-center
 
 ||t4.qy0.ru/*.gif
 
+! Dec 10, 2026 https://z-lib.sk (Litera Reader 自家廣告版位 lr-ad + Yandex 計數器)
+||litera-reader.com^
+||counter.yadro.ru^
+z-lib.sk##.lr-ad
