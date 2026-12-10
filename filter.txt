@@ -1214,8 +1214,6 @@ subhd.tv##body > .text-center
 ||counter.yadro.ru^
 z-lib.sk##.lr-ad
 
-! Dec 10, 2026 https://www.wnacg.com (頂部 dlh 橫幅＋偽裝成畫廊項目的 300x400 廣告圖，全在 t3/t4.qy0.ru)
-||t3.qy0.ru^
-||t4.qy0.ru^
+! Dec 10, 2026 https://www.wnacg.com（頂部 1170x120 橫幅在 div.dlh，圖與封面共用 t3/t4.qy0.ru，只能用 cosmetic 隱藏；轉址用 l.erodatalabs.com）
+||erodatalabs.com^
 wnacg.com##div.dlh
-wnacg.com##li.li.gallary_item:has(div.pic_box.cate-10)
