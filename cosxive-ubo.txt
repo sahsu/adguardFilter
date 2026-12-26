@@ -1,0 +1,7 @@
+! Title: CosXive — hide bottom overlay ad (first-party proxy)
+! Description: CosXive bottom banner (PC_OVERLAY_BANNER), side rails and the same-origin partner-content proxy. The bance tag is already DNS-blocked; these rules cover the first-party proxied ads.
+! Expires: 30 days
+cosxive.net##[data-ad-overlay]
+cosxive.net##[data-pc-side-rail-ad]
+||cosxive.net/api/partner-content/insight/proxy/$xhr,script,subdocument
+cosxive.net##+js(set-cookie, bnPopAdSt, stop)
